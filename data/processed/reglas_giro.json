@@ -1,0 +1,147 @@
+{
+  "reglas": [
+    {
+      "osm_id": 15524311,
+      "tipo": "no_left_turn",
+      "via": 1835638884,
+      "entrada": "1148895533:0:1:1",
+      "salidas_prohibidas": [
+        "761070556:0:2:1"
+      ]
+    },
+    {
+      "osm_id": 15524313,
+      "tipo": "no_left_turn",
+      "via": 4149608098,
+      "entrada": "1148895538:0:1:1",
+      "salidas_prohibidas": [
+        "1148895539:0:3:1"
+      ]
+    },
+    {
+      "osm_id": 15525407,
+      "tipo": "no_left_turn",
+      "via": 4152145765,
+      "entrada": "1148999281:0:1:1",
+      "salidas_prohibidas": [
+        "1148999279:0:1:1"
+      ]
+    },
+    {
+      "osm_id": 15675530,
+      "tipo": "no_u_turn",
+      "via": 266954463,
+      "entrada": "1550004130:0:2:1",
+      "salidas_prohibidas": [
+        "699991182:0:2:1"
+      ]
+    },
+    {
+      "osm_id": 15675531,
+      "tipo": "no_u_turn",
+      "via": 9251676340,
+      "entrada": "1002443659:0:5:1",
+      "salidas_prohibidas": [
+        "1002443660:0:5:1"
+      ]
+    },
+    {
+      "osm_id": 16062967,
+      "tipo": "no_left_turn",
+      "via": 3746737678,
+      "entrada": "1148692771:0:1:1",
+      "salidas_prohibidas": [
+        "376280755:0:1:1"
+      ]
+    }
+  ],
+  "pendientes": [
+    {
+      "relacion": {
+        "type": "relation",
+        "id": 13744560,
+        "members": [
+          {
+            "type": "way",
+            "ref": 1026485217,
+            "role": "from"
+          },
+          {
+            "type": "node",
+            "ref": 5134107770,
+            "role": "via"
+          }
+        ],
+        "tags": {
+          "implicit": "yes",
+          "restriction": "no_left_turn",
+          "type": "restriction"
+        }
+      },
+      "motivos": [
+        "miembro obligatorio ausente"
+      ]
+    },
+    {
+      "relacion": {
+        "type": "relation",
+        "id": 15521831,
+        "members": [
+          {
+            "type": "way",
+            "ref": 1148692774,
+            "role": "from"
+          },
+          {
+            "type": "way",
+            "ref": 1148692772,
+            "role": "via"
+          },
+          {
+            "type": "way",
+            "ref": 1148692771,
+            "role": "to"
+          }
+        ],
+        "tags": {
+          "restriction": "no_u_turn",
+          "type": "restriction"
+        }
+      },
+      "motivos": [
+        "referencia fuera de topologia: 1148692774"
+      ]
+    },
+    {
+      "relacion": {
+        "type": "relation",
+        "id": 15524312,
+        "members": [
+          {
+            "type": "way",
+            "ref": 1188603967,
+            "role": "to"
+          },
+          {
+            "type": "way",
+            "ref": 435556555,
+            "role": "via"
+          },
+          {
+            "type": "way",
+            "ref": 1148895536,
+            "role": "from"
+          }
+        ],
+        "tags": {
+          "restriction": "no_u_turn",
+          "type": "restriction"
+        }
+      },
+      "motivos": [
+        "via complejo: requiere historial de aristas"
+      ]
+    }
+  ],
+  "aplicadas_al_enrutamiento": false
+}

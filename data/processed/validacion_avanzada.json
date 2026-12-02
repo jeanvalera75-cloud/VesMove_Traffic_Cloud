@@ -1,0 +1,28 @@
+{
+  "nodos": 8070,
+  "aristas": 20111,
+  "componentes_debiles": 15,
+  "tamanos_componentes": [
+    7640,
+    394,
+    8,
+    3,
+    3,
+    3,
+    3,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2
+  ],
+  "reglas_giro_preparadas": 6,
+  "restricciones_pendientes": 3,
+  "semaforos": 41,
+  "semaforos_vinculados": 41,
+  "ciclos_reales_conocidos": 0,
+  "enrutamiento_restringido_habilitado": false
+}

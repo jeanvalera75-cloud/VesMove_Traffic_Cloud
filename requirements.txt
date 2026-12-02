@@ -1,0 +1,4 @@
+shapely>=2,<3
+pyproj>=3.6,<4
+
+networkx>=3,<4

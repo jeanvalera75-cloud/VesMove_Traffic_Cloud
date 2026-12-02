@@ -1,0 +1,1 @@
+{"vias_fuente": 4790, "nodos_fuente": 16322, "nodos_grafo": 8070, "tramos_fisicos": 11996, "aristas_dirigidas": 20111, "componentes_debiles": 15, "mayor_componente": 7640, "componentes_fuertes": 114, "mayor_componente_fuerte": 7577, "semaforos_en_grafo": 41, "omitidas": {"acceso_restringido": 640}, "restricciones_aplicadas": false, "uso": "analisis_preliminar"}

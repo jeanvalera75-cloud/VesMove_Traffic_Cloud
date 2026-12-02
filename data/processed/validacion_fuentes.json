@@ -1,0 +1,15 @@
+{
+  "nodos": 16322,
+  "vias_topologia": 4790,
+  "vias_geojson": 4700,
+  "vias_comunes": 4671,
+  "solo_topologia": 119,
+  "solo_geojson": 29,
+  "nodos_faltantes": [],
+  "restricciones_unicas": 9,
+  "duplicados": 9,
+  "restricciones_candidatas": 7,
+  "restricciones_pendientes": 2,
+  "semaforos": 41,
+  "semaforos_con_nodo": 41
+}

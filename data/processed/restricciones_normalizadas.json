@@ -1,0 +1,239 @@
+{
+  "candidatas": [
+    {
+      "type": "relation",
+      "id": 15524311,
+      "members": [
+        {
+          "type": "way",
+          "ref": 1148895533,
+          "role": "from"
+        },
+        {
+          "type": "node",
+          "ref": 1835638884,
+          "role": "via"
+        },
+        {
+          "type": "way",
+          "ref": 761070556,
+          "role": "to"
+        }
+      ],
+      "tags": {
+        "restriction": "no_left_turn",
+        "type": "restriction"
+      }
+    },
+    {
+      "type": "relation",
+      "id": 15524312,
+      "members": [
+        {
+          "type": "way",
+          "ref": 1188603967,
+          "role": "to"
+        },
+        {
+          "type": "way",
+          "ref": 435556555,
+          "role": "via"
+        },
+        {
+          "type": "way",
+          "ref": 1148895536,
+          "role": "from"
+        }
+      ],
+      "tags": {
+        "restriction": "no_u_turn",
+        "type": "restriction"
+      }
+    },
+    {
+      "type": "relation",
+      "id": 15524313,
+      "members": [
+        {
+          "type": "way",
+          "ref": 1148895538,
+          "role": "from"
+        },
+        {
+          "type": "node",
+          "ref": 4149608098,
+          "role": "via"
+        },
+        {
+          "type": "way",
+          "ref": 1148895539,
+          "role": "to"
+        }
+      ],
+      "tags": {
+        "restriction": "no_left_turn",
+        "type": "restriction"
+      }
+    },
+    {
+      "type": "relation",
+      "id": 15525407,
+      "members": [
+        {
+          "type": "way",
+          "ref": 1148999281,
+          "role": "from"
+        },
+        {
+          "type": "node",
+          "ref": 4152145765,
+          "role": "via"
+        },
+        {
+          "type": "way",
+          "ref": 1148999279,
+          "role": "to"
+        }
+      ],
+      "tags": {
+        "restriction": "no_left_turn",
+        "type": "restriction"
+      }
+    },
+    {
+      "type": "relation",
+      "id": 15675530,
+      "members": [
+        {
+          "type": "way",
+          "ref": 1550004130,
+          "role": "from"
+        },
+        {
+          "type": "way",
+          "ref": 699991182,
+          "role": "to"
+        },
+        {
+          "type": "node",
+          "ref": 266954463,
+          "role": "via"
+        }
+      ],
+      "tags": {
+        "implicit": "yes",
+        "restriction": "no_u_turn",
+        "type": "restriction"
+      }
+    },
+    {
+      "type": "relation",
+      "id": 15675531,
+      "members": [
+        {
+          "type": "way",
+          "ref": 1002443659,
+          "role": "from"
+        },
+        {
+          "type": "way",
+          "ref": 1002443660,
+          "role": "to"
+        },
+        {
+          "type": "node",
+          "ref": 9251676340,
+          "role": "via"
+        }
+      ],
+      "tags": {
+        "implicit": "yes",
+        "restriction": "no_u_turn",
+        "type": "restriction"
+      }
+    },
+    {
+      "type": "relation",
+      "id": 16062967,
+      "members": [
+        {
+          "type": "way",
+          "ref": 376280755,
+          "role": "to"
+        },
+        {
+          "type": "node",
+          "ref": 3746737678,
+          "role": "via"
+        },
+        {
+          "type": "way",
+          "ref": 1148692771,
+          "role": "from"
+        }
+      ],
+      "tags": {
+        "restriction": "no_left_turn",
+        "type": "restriction"
+      }
+    }
+  ],
+  "pendientes": [
+    {
+      "relacion": {
+        "type": "relation",
+        "id": 13744560,
+        "members": [
+          {
+            "type": "way",
+            "ref": 1026485217,
+            "role": "from"
+          },
+          {
+            "type": "node",
+            "ref": 5134107770,
+            "role": "via"
+          }
+        ],
+        "tags": {
+          "implicit": "yes",
+          "restriction": "no_left_turn",
+          "type": "restriction"
+        }
+      },
+      "motivos": [
+        "miembro obligatorio ausente"
+      ]
+    },
+    {
+      "relacion": {
+        "type": "relation",
+        "id": 15521831,
+        "members": [
+          {
+            "type": "way",
+            "ref": 1148692774,
+            "role": "from"
+          },
+          {
+            "type": "way",
+            "ref": 1148692772,
+            "role": "via"
+          },
+          {
+            "type": "way",
+            "ref": 1148692771,
+            "role": "to"
+          }
+        ],
+        "tags": {
+          "restriction": "no_u_turn",
+          "type": "restriction"
+        }
+      },
+      "motivos": [
+        "referencia fuera de topologia: 1148692774"
+      ]
+    }
+  ]
+}
